@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<!-- saved from url=(0072)file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html#activities -->
+<html lang="vi"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THPT Nguyễn Thị Minh Khai</title>
+
+<style>
+/* =========================
+   1. CÀI ĐẶT GIAO DIỆN
+========================= */
+:root {
+    --navy: #173D65;
+    --blue: #397DBB;
+    --darkblue: #245A91;
+    --gold: #E8C875;
+
+    --light: #F3F8FD;
+    --white: #FFFFFF;
+    --text: #344B63;
+    --muted: #71849A;
+
+    --border: #DCE8F3;
+    --shadow: 0 8px 28px rgba(30, 70, 110, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #F8FBFF;
+    color: #40546B;
+    font-family: "Be Vietnam Pro", "Segoe UI", sans-serif;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =========================
+   2. THANH THÔNG TIN
+========================= */
+.topbar {
+    background: var(--darkblue);
+    color: white;
+    padding: 8px 0;
+    font-size: 13px;
+}
+
+.topbar .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* =========================
+   3. HEADER VÀ MENU
+========================= */
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px #00000012;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+    gap: 20px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: var(--blue);
+    border: 3px solid var(--gold);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.logo-area h1 {
+    color: var(--darkblue);
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.logo-area p {
+    font-size: 12px;
+    color: #718399;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+.menu-button {
+    display: none;
+    background: var(--blue);
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* =========================
+   4. BANNER TRANG CHỦ
+========================= */
+.hero {
+    min-height: 380px;
+    aspect-ratio: 19 / 6;
+    display: flex;
+    align-items: center;
+    color: #FFFFFF;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(4, 30, 64, 0.58),
+            rgba(4, 30, 64, 0.20)
+        ),
+        url("banner.jpg") center / cover no-repeat;
+}
+
+/* Nội dung banner */
+.hero-content {
+    max-width: 700px;
+    padding: 65px 0;
+}
+
+/* Dòng chữ nhỏ phía trên */
+.hero .small-title i {
+    color: #FFE3A0;
+    font-family: "Be Vietnam Pro", "Segoe UI", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 8px rgba(0, 20, 50, 0.65);
+}
+
+/* Tiêu đề chính */
+.hero h2 {
+    color: #FFF3D6;
+    font-family: "Be Vietnam Pro", "Segoe UI", sans-serif;
+    font-size: clamp(34px, 5vw, 55px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 20px 0;
+    text-shadow:
+        0 2px 4px rgba(0, 20, 50, 0.65),
+        0 0 18px rgba(255, 220, 150, 0.25);
+}
+
+/* Dòng giới thiệu */
+.hero p {
+    color: #D9ECFF;
+    font-family: "Be Vietnam Pro", "Segoe UI", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.7;
+    max-width: 600px;
+    text-shadow: 0 2px 6px rgba(0, 20, 50, 0.65);
+}
+
+/* Khung các nút */
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+/* Nút chính */
+.btn {
+    display: inline-block;
+    padding: 13px 24px;
+    background: #FFE3A0;
+    color: #173D65;
+    border-radius: 7px;
+    font-weight: 700;
+    text-decoration: none;
+    border: 2px solid #FFE3A0;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #FFFFFF;
+    color: #245A91;
+    border-color: #FFFFFF;
+    transform: translateY(-4px);
+}
+
+/* Nút phụ */
+.btn-white {
+    background: rgba(255, 255, 255, 0.08);
+    color: #FFFFFF;
+    border: 2px solid rgba(255, 255, 255, 0.85);
+}
+
+.btn-white:hover {
+    background: #FFFFFF;
+    color: #245A91;
+    border-color: #FFFFFF;
+}
+
+/* Banner trên điện thoại */
+@media (max-width: 680px) {
+    .hero {
+        aspect-ratio: auto;
+        min-height: 490px;
+    }
+
+    .hero-content {
+        padding: 60px 0;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+
+/* =========================
+   5. CÁC PHẦN SECTION
+========================= */
+section {
+    padding: 75px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title span {
+    color: var(--blue);
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.section-title h2 {
+    color: var(--darkblue);
+    font-size: 35px;
+    margin: 10px 0;
+}
+
+.section-title p {
+    color: #718399;
+    max-width: 700px;
+    margin: auto;
+}
+
+.bg-light {
+    background: var(--light);
+}
+
+/* =========================
+   6. GIỚI THIỆU TRƯỜNG
+========================= */
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-content img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-text h3 {
+    font-size: 28px;
+    color: var(--darkblue);
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: #60758b;
+    margin-bottom: 15px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.stat {
+    background: white;
+    padding: 18px 10px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #e1ebf5;
+}
+
+.stat h4 {
+    color: var(--blue);
+    font-size: 18px;
+}
+
+.stat p {
+    font-size: 12px;
+    margin: 5px 0 0;
+}
+
+/* =========================
+   7. TIN TỨC
+========================= */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #e4edf6;
+    box-shadow: 0 8px 25px #00000008;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px #00000015;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content span {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card-content h3 {
+    color: var(--darkblue);
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.card-content p {
+    color: #718399;
+    font-size: 14px;
+}
+
+.card-content a {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--blue);
+    font-weight: bold;
+}
+
+/* =========================
+   8. HOẠT ĐỘNG HỌC SINH
+========================= */
+.activity {
+    background: var(--light);
+}
+
+/* =========================
+   9. THƯ VIỆN ẢNH
+========================= */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+    filter: brightness(0.85);
+}
+
+/* =========================
+   10. VIDEO
+========================= */
+.video-box {
+    background: var(--darkblue);
+    padding: 30px;
+    border-radius: 15px;
+    color: white;
+}
+
+.video-box h3 {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.video-box video {
+    width: 100%;
+    max-height: 550px;
+    background: black;
+    border-radius: 10px;
+}
+
+/* =========================
+   11. LIÊN HỆ
+========================= */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.contact-box {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid #e2ebf4;
+}
+
+.contact-box h3 {
+    color: var(--darkblue);
+    margin-bottom: 18px;
+}
+
+.contact-info p {
+    padding: 13px 0;
+    border-bottom: 1px solid #edf2f7;
+}
+
+form {
+    display: grid;
+    gap: 14px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d6e2ee;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+form button {
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* =========================
+   12. FOOTER
+========================= */
+footer {
+    background: #052b53;
+    color: #d8e7f5;
+    padding: 35px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+footer h3 {
+    color: white;
+}
+
+footer p {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* =========================
+   13. NÚT LÊN ĐẦU TRANG
+========================= */
+#backTop {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 45px;
+    height: 45px;
+    background: var(--blue);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+}
+
+/* =========================
+   14. HIỆU ỨNG HIỆN DẦN
+========================= */
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: 0.7s;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================
+   15. PHÓNG TO ẢNH
+========================= */
+.image-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.image-modal img {
+    max-width: 95%;
+    max-height: 90%;
+    border-radius: 10px;
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+/* =========================
+   16. RESPONSIVE ĐIỆN THOẠI
+========================= */
+@media (max-width: 900px) {
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .header-content {
+        flex-wrap: wrap;
+    }
+
+    .logo-area h1 {
+        font-size: 15px;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        padding: 10px 0;
+        border-top: 1px solid #eee;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .about-content,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content img {
+        height: 260px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery img {
+        height: 150px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    section {
+        padding: 55px 0;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+}
+h1, h2, h3 {
+    font-family: "Playfair Display", serif;
+    color: #102C50;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+p, a, button, li {
+    font-family: "Be Vietnam Pro", "Segoe UI", sans-serif;
+}
+/* ===== MÀU NỀN TOÀN WEBSITE ===== */
+
+body {
+    background: #F3F8FD;
+    color: #344B63;
+    font-family: "Be Vietnam Pro", "Segoe UI", sans-serif;
+}
+
+/* Nền các khu vực nội dung */
+section {
+    background-color: #F3F8FD;
+}
+
+/* Các khung nội dung, thẻ thông tin */
+.card,
+.box,
+.news-card,
+.feature-card {
+    background: #FFFFFF;
+    border: 1px solid #E1EAF3;
+    box-shadow: 0 8px 28px rgba(30, 70, 110, 0.06);
+    border-radius: 14px;
+}
+
+/* Khu vực nền trắng */
+.bg-white {
+    background-color: #FFFFFF;
+}
+
+/* Khu vực nền xanh nhạt */
+.bg-light {
+    background-color: #EAF3FC;
+}
+
+/* Tiêu đề các mục */
+h2,
+h3,
+h4 {
+    color: #245A91;
+}
+
+/* Đường phân cách */
+hr {
+    border: 0;
+    border-top: 1px solid #DCE8F3;
+}
+</style>
+</head>
+
+<body>
+
+<!-- THANH THÔNG TIN -->
+<div class="topbar">
+    <div class="container">
+        <span>Cổng thông tin giáo dục</span>
+        <span>Chào mừng quý thầy cô, phụ huynh và học sinh</span>
+    </div>
+</div>
+
+<!-- HEADER -->
+<header>
+    <div class="container header-content">
+
+        <a href="file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html#home" class="logo-area">
+            <div class="logo">
+                <img src="./THPT Nguyễn Thị Minh Khai - xhoang_files/logo1.png" alt="Logo trường" width="80" height="">
+            </div>
+			
+
+            <div>
+                <h1>TRƯỜNG THPT<br>NGUYỄN THỊ MINH KHAI</h1>
+                <p>Tri thức – Nhân cách – Khát vọng</p>
+            </div>
+        </a>
+
+        <button class="menu-button" id="menuButton">☰</button>
+
+        <nav id="navigation">
+            <a href="file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html#home">Trang chủ</a>
+            <a href="file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html#about">Giới thiệu</a>
+            <a href="file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html#news">Tin tức</a>
+            <a href="file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html#activities">Hoạt động</a>
+            <a href="file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html#gallery">Thư viện</a>
+            <a href="file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html#contact">Liên hệ</a>
+        </nav>
+
+    </div>
+</header>
+
+<!-- TRANG CHỦ -->
+<section class="hero" id="home">
+    <div class="container hero-content">
+
+        <p class="small-title">MÔI TRƯỜNG HỌC TẬP – ƯƠM MẦM TƯƠNG LAI</p>
+
+        <h2>
+            TRƯỜNG THPT<br>
+            NGUYỄN THỊ MINH KHAI
+        </h2>
+
+        <p>
+            Nơi nuôi dưỡng tri thức, rèn luyện nhân cách
+            và chắp cánh ước mơ cho thế hệ trẻ.
+        </p>
+
+        <div class="buttons">
+            <a href="file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html#about" class="btn">Khám phá nhà trường</a>
+            <a href="file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html#news" class="btn btn-white">Tin tức mới nhất</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- GIỚI THIỆU -->
+<section class="bg-light" id="about">
+    <div class="container">
+
+        <div class="section-title reveal show">
+            <span>VỀ CHÚNG TÔI</span>
+            <h2>Giới thiệu nhà trường</h2>
+            <p>
+                Không ngừng đổi mới giáo dục,
+                xây dựng môi trường học tập tích cực và thân thiện.
+            </p>
+        </div>
+
+        <div class="about-content reveal show">
+
+            <img src="./THPT Nguyễn Thị Minh Khai - xhoang_files/ok.jpg" alt="Khuôn viên trường học">
+
+            <div class="about-text">
+
+                <h3>Chắp cánh những ước mơ</h3>
+
+                <p>
+                    Trường THPT Nguyễn Thị Minh Khai hướng tới
+                    xây dựng môi trường giáo dục toàn diện,
+                    nơi mỗi học sinh được phát triển năng lực,
+                    phẩm chất và tinh thần sáng tạo.
+                </p>
+
+                <p>
+                    Với sự tận tâm của đội ngũ giáo viên
+                    cùng sự nỗ lực của học sinh, nhà trường
+                    luôn chú trọng chất lượng dạy và học,
+                    hoạt động trải nghiệm và các giá trị nhân văn.
+                </p>
+
+                <div class="stats">
+
+                    <div class="stat">
+                        <h4>Chất lượng</h4>
+                        <p>Giáo dục toàn diện</p>
+                    </div>
+
+                    <div class="stat">
+                        <h4>Sáng tạo</h4>
+                        <p>Học tập chủ động</p>
+                    </div>
+
+                    <div class="stat">
+                        <h4>Đoàn kết</h4>
+                        <p>Cùng nhau phát triển</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TIN TỨC -->
+<section id="news">
+    <div class="container">
+
+        <div class="section-title reveal show">
+            <span>CẬP NHẬT</span>
+            <h2>Tin tức – Sự kiện</h2>
+            <p>Những thông tin và hoạt động nổi bật của nhà trường.</p>
+        </div>
+
+        <div class="card-grid">
+
+            <div class="card reveal show">
+                <img src="./THPT Nguyễn Thị Minh Khai - xhoang_files/khaigiang.jpg" alt="Lễ khai giảng">
+
+                <div class="card-content">
+                    <span>HOẠT ĐỘNG NHÀ TRƯỜNG</span>
+                    <h3>Chào đón năm học mới</h3>
+                    <p>
+                        Khởi đầu hành trình học tập với nhiều
+                        mục tiêu, niềm vui và kỳ vọng mới.
+                    </p>
+                    <a href="file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html#activities">Tìm hiểu thêm →</a>
+                </div>
+            </div>
+
+            <div class="card reveal show">
+                <img src="./THPT Nguyễn Thị Minh Khai - xhoang_files/12.jpg" alt="Học sinh học tập">
+
+                <div class="card-content">
+                    <span>DẠY VÀ HỌC</span>
+                    <h3>Đổi mới phương pháp học tập</h3>
+                    <p>
+                        Khuyến khích tinh thần tự học,
+                        hợp tác và vận dụng kiến thức thực tiễn.
+                    </p>
+                    <a href="file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html#activities">Tìm hiểu thêm →</a>
+                </div>
+            </div>
+
+            <div class="card reveal show">
+                <img src="./THPT Nguyễn Thị Minh Khai - xhoang_files/sinhhoat.jpg" alt="Hoạt động tập thể">
+
+                <div class="card-content">
+                    <span>ĐOÀN – HỘI</span>
+                    <h3>Sôi nổi hoạt động học sinh</h3>
+                    <p>
+                        Các hoạt động tập thể góp phần rèn luyện
+                        kỹ năng và tinh thần đoàn kết.
+                    </p>
+                    <a href="file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html#activities">Tìm hiểu thêm →</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- HOẠT ĐỘNG -->
+<section class="activity" id="activities">
+    <div class="container">
+
+        <div class="section-title reveal show">
+            <span>HỌC TẬP VÀ TRẢI NGHIỆM</span>
+            <h2>Hoạt động học sinh</h2>
+            <p>
+                Học đi đôi với hành – phát triển năng lực
+                qua trải nghiệm thực tế.
+            </p>
+        </div>
+
+        <div class="card-grid">
+
+            <div class="card reveal show">
+                <img src="./THPT Nguyễn Thị Minh Khai - xhoang_files/vannghe.jpg" alt="Hoạt động STEM">
+
+                <div class="card-content">
+                    <h3>Văn Nghệ</h3>
+                    <p>
+                        Tinh thần đoàn kết.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card reveal show">
+                <img src="./THPT Nguyễn Thị Minh Khai - xhoang_files/thethao1.jpg" alt="Hoạt động văn nghệ">
+
+                <div class="card-content">
+                    <h3> Thể thao</h3>
+                    <p>
+                        Phát huy năng khiếu, rèn luyện sức khỏe
+                        và tạo nên những kỷ niệm học đường.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card reveal show">
+                <img src="./THPT Nguyễn Thị Minh Khai - xhoang_files/ngoaikhoa.jpg" alt="Hoạt động ngoại khóa">
+
+                <div class="card-content">
+                    <h3>Đoàn trường – Ngoại khóa</h3>
+                    <p>
+                        Lan tỏa tinh thần tình nguyện,
+                        sống có trách nhiệm và gắn kết cộng đồng.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- THƯ VIỆN -->
+<section id="gallery">
+    <div class="container">
+
+        <div class="section-title reveal show">
+            <span>KHOẢNH KHẮC HỌC ĐƯỜNG</span>
+            <h2>Thư viện hình ảnh</h2>
+            <p>
+                Những hình ảnh đẹp về học tập,
+                bạn bè và hoạt động tại trường.
+            </p>
+        </div>
+
+        <div class="gallery reveal show">
+
+            <img src="./THPT Nguyễn Thị Minh Khai - xhoang_files/thuvien.jpg" alt="Tập thể dục giữa giờ">
+
+            <img src="./THPT Nguyễn Thị Minh Khai - xhoang_files/thuvien1.jpg" alt="Học sinh">
+
+            <img src="./THPT Nguyễn Thị Minh Khai - xhoang_files/thuvien2.jpg" alt="Lớp học">
+
+            <img src="./THPT Nguyễn Thị Minh Khai - xhoang_files/thuvien3.jpg" alt="Hoạt động trường">
+
+        </div>
+    </div>
+</section>
+
+<!-- VIDEO -->
+<section class="bg-light">
+    <div class="container">
+
+        <div class="video-box reveal show">
+
+            <h3>Video Trước Ngày Nhà Giáo Việt Nam</h3>
+
+            <video controls="" poster="video.mp4" width="750" height="700">
+
+                <source src="video.mp4" type="video/mp4">
+
+                Trình duyệt không hỗ trợ video.
+
+            </video>
+
+            <p style="text-align:center;margin-top:12px">
+                Chúc các bạn xem vui vẻ !
+            </p>
+
+        </div>
+    </div>
+</section>
+
+<!-- LIÊN HỆ -->
+<section class="bg-light" id="contact">
+    <div class="container">
+
+        <div class="section-title reveal show">
+            <span>KẾT NỐI VỚI CHÚNG TÔI</span>
+            <h2>Thông tin liên hệ</h2>
+            <p>
+                Liên hệ nhà trường để được hỗ trợ
+                và giải đáp thông tin.
+            </p>
+        </div>
+
+        <div class="contact-grid reveal show">
+
+            <div class="contact-box contact-info">
+
+                <h3>Trường THPT Nguyễn Thị Minh Khai</h3>
+
+                <p>📍 Địa chỉ: Thôn Blo- Xã Ia Băng - Tỉnh Gia Lai</p>
+
+                <p>☎️ Điện thoại: 0123456789</p>
+
+                <p>✉️ Email: truongthptnguyenthiminhkhai@gmail.com</p>
+
+            </div>
+
+            <div class="contact-box">
+
+                <h3>Gửi lời nhắn</h3>
+
+                <form id="contactForm">
+
+                    <input type="text" placeholder="Họ và tên" required="">
+
+                    <input type="email" placeholder="Địa chỉ email" required="">
+
+                    <textarea placeholder="Nội dung lời nhắn" required=""></textarea>
+
+                    <button class="btn" type="submit">
+                        Gửi thông tin
+                    </button>
+
+                </form>
+
+                <p id="formMessage" style="margin-top:12px"></p>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container footer-content">
+
+        <div>
+            <h3>TRƯỜNG THPT NGUYỄN THỊ MINH KHAI</h3>
+            <p>Tri thức – Nhân cách – Khát vọng</p>
+        </div>
+
+        <div>
+            <p>© 2026 Trường THPT Nguyễn Thị Minh Khai</p>
+            <p>Website giới thiệu nhà trường</p>
+        </div>
+
+    </div>
+</footer>
+
+<!-- NÚT LÊN ĐẦU TRANG -->
+<button id="backTop" style="display: none;">↑</button>
+
+<!-- KHUNG PHÓNG TO ẢNH -->
+<div class="image-modal" id="imageModal">
+    <span class="close-modal" id="closeModal">×</span>
+    <img id="modalImage" src="file:///D:/Xu%C3%A2n%20Ho%C3%A0ng/Xu%C3%A2n%20Ho%C3%A0ng.html" alt="Ảnh phóng to">
+</div>
+
+<script>
+
+/* =========================
+   MENU ĐIỆN THOẠI
+========================= */
+const menuButton = document.getElementById("menuButton");
+const navigation = document.getElementById("navigation");
+
+menuButton.addEventListener("click", function() {
+    navigation.classList.toggle("active");
+});
+
+navigation.querySelectorAll("a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        navigation.classList.remove("active");
+    });
+});
+
+/* =========================
+   NÚT LÊN ĐẦU TRANG
+========================= */
+const backTop = document.getElementById("backTop");
+
+window.addEventListener("scroll", function() {
+    if (window.scrollY > 300) {
+        backTop.style.display = "block";
+    } else {
+        backTop.style.display = "none";
+    }
+});
+
+backTop.addEventListener("click", function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+/* =========================
+   HIỆU ỨNG CUỘN TRANG
+========================= */
+const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+document.querySelectorAll(".reveal").forEach(function(element) {
+    observer.observe(element);
+});
+
+/* =========================
+   PHÓNG TO ẢNH THƯ VIỆN
+========================= */
+const imageModal = document.getElementById("imageModal");
+const modalImage = document.getElementById("modalImage");
+const closeModal = document.getElementById("closeModal");
+
+document.querySelectorAll(".gallery img").forEach(function(image) {
+    image.addEventListener("click", function() {
+        modalImage.src = image.src;
+        imageModal.style.display = "flex";
+    });
+});
+
+closeModal.addEventListener("click", function() {
+    imageModal.style.display = "none";
+});
+
+imageModal.addEventListener("click", function(event) {
+    if (event.target === imageModal) {
+        imageModal.style.display = "none";
+    }
+});
+
+/* =========================
+   BIỂU MẪU LIÊN HỆ DEMO
+========================= */
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    document.getElementById("formMessage").textContent =
+        "Cảm ơn bạn đã gửi lời nhắn! Đây là biểu mẫu demo.";
+
+    this.reset();
+});
+
+</script>
+<!-- NHẠC NỀN WEBSITE -->
+<audio id="backgroundMusic" autoplay="" loop="" muted="">
+    <source src="nhacnen.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicButton" onclick="toggleMusic()">
+    🔊 Bật âm thanh
+</button>
+
+<style>
+#musicButton {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 9999;
+
+    background: linear-gradient(135deg, #102c50, #06172d);
+    color: #f8f1df;
+
+    border: 1px solid #c9a96e;
+    border-radius: 50px;
+
+    padding: 13px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(4, 20, 40, 0.25);
+    transition: all 0.3s ease;
+}
+
+#musicButton:hover {
+    background: linear-gradient(135deg, #c9a96e, #e6d3a3);
+    color: #102c50;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(4, 20, 40, 0.3);
+}
+</style>
+
+<script>
+const backgroundMusic = document.getElementById("backgroundMusic");
+const musicButton = document.getElementById("musicButton");
+
+backgroundMusic.volume = 0.35;
+
+// Tự chạy khi mở website (ban đầu ở chế độ im lặng)
+window.addEventListener("load", function () {
+    backgroundMusic.play().catch(function () {
+        console.log("Không thể tự phát nhạc.");
+    });
+});
+
+// Bấm nút để bật/tắt âm thanh
+function toggleMusic() {
+    if (backgroundMusic.muted) {
+        backgroundMusic.muted = false;
+        backgroundMusic.play();
+        musicButton.textContent = "🔇 Tắt nhạc";
+    } else {
+        backgroundMusic.muted = true;
+        musicButton.textContent = "🔊 Bật âm thanh";
+    }
+}
+</script>
+
+</body></html>
